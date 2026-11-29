@@ -21,7 +21,7 @@ requires = ["uv_build>=0.10.12,<1"]
 build-backend = "uv_build"
 
 [tool.uv.build-backend]
-module-name = "dtp"
+module-name = ["analysis", "prep", "training"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
