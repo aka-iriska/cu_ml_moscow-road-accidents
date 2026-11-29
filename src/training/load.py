@@ -10,8 +10,8 @@ RAW_DIR = PROJECT_ROOT / "data"
 PARQUET_NAME = "dtp_moscow.parquet"
 LOCAL_PARQUET = RAW_DIR / "processed" / PARQUET_NAME
 
-# Имя датасета на Kaggle вида "<user>/dtp-moscow-region". TODO Заполнить после публикации.
-KAGGLE_DATASET: str | None = None
+# очищенный датасет на Kaggle; None отключает скачивание
+KAGGLE_DATASET: str | None = "dulinaira/moscow-region-road-accidents-2015-2026"
 REQUIRED_COLUMNS = ("injury_level", "geo_repair", "experience_codes_count")
 
 

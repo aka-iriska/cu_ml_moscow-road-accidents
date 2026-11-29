@@ -65,8 +65,14 @@ uv sync
 uv run --directory src python -m prep.build
 ```
 
-**Вариант Б - скачать готовый файл с Kaggle.** `load_dataset()` сам скачает файл через `kagglehub`, 
-если локального нет.
+**Вариант Б - скачать готовый файл с [Kaggle](https://www.kaggle.com/datasets/dulinaira/moscow-region-road-accidents-2015-2026).**
+Если локального parquet нет, `load_dataset()` из `training.load` сам скачает его через `kagglehub`:
+
+```powershell
+uv run --directory src python -c "from training.load import load_dataset; print(load_dataset().shape)"
+```
+
+Для обучения моделей этой таблицы достаточно.
 
 ### 4. Запустить
 
