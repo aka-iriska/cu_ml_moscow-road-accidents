@@ -16,15 +16,12 @@ dependencies = [
     "seaborn>=0.13.2",
 ]
 
-[build-system]
-requires = ["uv_build>=0.10.12,<1"]
-build-backend = "uv_build"
-
-[tool.uv.build-backend]
-module-name = ["analysis", "prep", "training"]
+[tool.uv]
+package = false
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["src"]
 
 [dependency-groups]
 dev = [

@@ -62,7 +62,7 @@ uv sync
 распакуйте `moskva.geojson` и `moskovskaia-oblast.geojson` в папку `data/` и выполните:
 
 ```powershell
-uv run python -m dtp.build
+uv run --directory src python -m prep.build
 ```
 
 **Вариант Б - скачать готовый файл с Kaggle.** `load_dataset()` сам скачает файл через `kagglehub`, 
